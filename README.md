@@ -1,9 +1,9 @@
 ### [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Roboto+Mono&color=000000&lines=Hi+%F0%9F%91%8B%2C+I+am+Naveen)](https://git.io/typing-svg)
 
-![](https://komarev.com/ghpvc/?username=nobodyme&color=brightgreen)
+![](https://komarev.com/ghpvc/?username=thatnaveenguy&color=brightgreen)
 
 <!--
-**nobodyme/nobodyme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**thatnaveenguy/thatnaveenguy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
